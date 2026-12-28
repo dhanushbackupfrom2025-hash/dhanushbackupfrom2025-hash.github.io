@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Absolute Ezhuthachan — Creator Studio</title>
+  <style>
+    :root { --bg: #0b1220; --card: #121c30; --accent: #ffd60a; --cyan: #4ef2ff; --text: #f3f6fc; --muted: #b0bfd6; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top right, #1b2c4e 0%, var(--bg) 58%);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 32px 20px;
+      line-height: 1.65;
+    }
+    main {
+      max-width: 720px;
+      width: 100%;
+      background: var(--card);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 20px;
+      padding: 40px 36px;
+      box-shadow: 0 24px 60px rgba(0,0,0,0.45);
+    }
+    .badge {
+      display: inline-block;
+      background: var(--accent);
+      color: #0b1220;
+      font-weight: 800;
+      font-size: 12px;
+      letter-spacing: 1.6px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 18px;
+      text-transform: uppercase;
+    }
+    h1 { font-size: 32px; line-height: 1.2; margin-bottom: 8px; }
+    .ml { color: var(--cyan); font-size: 18px; margin-bottom: 22px; }
+    p { color: var(--muted); margin-bottom: 16px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px; margin: 24px 0; }
+    .tile {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 12px;
+      padding: 16px;
+    }
+    .tile strong { display: block; color: var(--text); margin-bottom: 4px; font-size: 14px; }
+    .tile span { font-size: 13px; color: var(--muted); }
+    .cta {
+      display: inline-block;
+      margin-top: 8px;
+      padding: 12px 22px;
+      background: #ff2a2a;
+      color: #fff;
+      font-weight: 700;
+      text-decoration: none;
+      border-radius: 10px;
+    }
+    footer {
+      margin-top: 30px;
+      padding-top: 18px;
+      border-top: 1px solid rgba(255,255,255,0.08);
+      font-size: 14px;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+    }
+    footer a { color: var(--cyan); text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="badge">Personal Creator Utility</div>
+    <h1>Absolute Ezhuthachan</h1>
+    <div class="ml">അബ്സല്യൂട്ട് എഴുത്തച്ഛൻ &bull; Official Channel Upload Tool</div>
+    <p>
+      This website serves as the home page for the private, single-owner publishing utility used exclusively by the creator of the <strong>Absolute Ezhuthachan</strong> YouTube channel (<code>@absolute_ezhuthachan</code>) to schedule Malayalam Shorts, long-form educational videos, custom thumbnails, and bilingual subtitles.
+    </p>
+    <div class="grid">
+      <div class="tile">
+        <strong>Private Single-Owner Tool</strong>
+        <span>Used solely to manage the owner's own YouTube channel. Not offered to the public.</span>
+      </div>
+      <div class="tile">
+        <strong>Videos &amp; Scheduling</strong>
+        <span>Uploads MP4 videos, sets publish times, and attaches custom thumbnails.</span>
+      </div>
+      <div class="tile">
+        <strong>Dual ML + EN Captions</strong>
+        <span>Adds Malayalam and English SRT subtitle tracks for global accessibility.</span>
+      </div>
+    </div>
+    <a class="cta" href="https://www.youtube.com/@absolute_ezhuthachan" target="_blank" rel="noopener">Visit YouTube Channel</a>
+    <footer>
+      <a href="./privacy.html">Privacy Policy</a>
+      <a href="./terms.html">Terms of Service</a>
+      <span>Contact: dhanushbackupfrom2025@gmail.com</span>
+    </footer>
+  </main>
+</body>
+</html>
